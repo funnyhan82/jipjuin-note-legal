@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>개인정보처리방침 — 집주인 월세노트</title>
+<style>
+  :root{
+    --bg:#f4f6f9;--panel:#fff;--text:#182133;--muted:#5c6678;--line:#e3e7ee;--accent:#3b5bdb;--weak:#eaeefd;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0c1118;--panel:#151c26;--text:#e8eef6;--muted:#9aa7ba;--line:#25303f;--accent:#7c9cff;--weak:#1a2540}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 18px calc(48px + env(safe-area-inset-bottom))}
+  header{padding:18px 0 20px;border-bottom:1px solid var(--line);margin-bottom:22px}
+  h1{font-size:22px;margin:0 0 6px;letter-spacing:-.03em}
+  .sub{font-size:12.5px;color:var(--muted)}
+  h2{font-size:16px;margin:28px 0 8px;letter-spacing:-.02em}
+  p,li{font-size:14.5px;color:var(--text)}
+  .muted{color:var(--muted)}
+  ul{padding-left:20px;margin:8px 0}
+  li{margin:4px 0}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+  .box strong{color:var(--accent)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--weak);font-weight:700;white-space:nowrap}
+  footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+  code{background:var(--weak);border-radius:5px;padding:1px 5px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>개인정보처리방침</h1>
+    <div class="sub">집주인 월세노트 (월세·보증금·임대관리) · 시행일 2026년 12월 8일</div>
+  </header>
+
+  <div class="box">
+    <p style="margin:0"><strong>한 줄 요약</strong> — 이 앱은 회원가입도, 서버도, 광고도 없습니다. 적은 내용은 그 기기 안에만 저장되고 어디로도 보내지 않습니다.</p>
+  </div>
+
+  <h2>1. 수집하는 개인정보</h2>
+  <p>집주인 월세노트는 개발자나 제3자에게 전송되는 개인정보를 <strong>수집하지 않습니다</strong>. 회원가입, 로그인, 계정 생성 절차가 없으며, 앱 이용 기록이나 통계를 수집하는 분석 도구도 넣지 않았습니다.</p>
+  <p>앱은 위치, 연락처, 마이크 권한을 요청하지 않습니다. 사진은 <strong>이용자가 사진 고르기·찍기 버튼을 눌렀을 때만</strong> 기기의 사진 선택기(또는 카메라)를 통해 들어오며, 앱이 사진첩을 훑어보지 않습니다. 안드로이드 8~9 기기에서는 갤러리 앨범에 사진을 저장하기 위해 저장 권한(WRITE_EXTERNAL_STORAGE)을, 안드로이드 10 이상은 권한 없이 저장합니다. iOS에서는 카메라 권한과, 고른 사진을 사진 앱의 '집주인 월세노트' 앨범에 저장하기 위한 <strong>사진 추가 권한</strong>(NSPhotoLibraryAddUsageDescription)만 요청합니다.</p>
+
+  <h2>2. 기기에 저장되는 정보</h2>
+  <p>이용자가 직접 입력한 다음 정보는 <strong>그 기기의 앱 저장 공간(브라우저 localStorage)</strong>에만 저장됩니다.</p>
+  <table>
+    <tr><th>항목</th><th>내용</th><th>저장 위치</th></tr>
+    <tr><td>호실·계약 정보</td><td>호실 이름, 상태, 계약 기간, 계약 경로, 수수료</td><td>기기 내부</td></tr>
+    <tr><td>임차인 정보</td><td>이름, 휴대폰 번호, 이전 주소, 신분증 번호</td><td>기기 내부</td></tr>
+    <tr><td>금전 기록</td><td>보증금, 월세, 관리비, 주차비, 공과금, 수리·청소비</td><td>기기 내부</td></tr>
+    <tr><td>주차 정보</td><td>주차 여부, 차량번호, 월 주차비</td><td>기기 내부</td></tr>
+    <tr><td>퇴실 이력</td><td>지난 임차인의 위 정보와 정산 내역</td><td>기기 내부</td></tr>
+    <tr><td>앱 설정</td><td>건물명, 임대인 이름·연락처, 주차 대수, 문자 템플릿</td><td>기기 내부</td></tr>
+    <tr><td>사진·증빙</td><td>입주 전·퇴실 후 사진, 계약서 사진, 수리 영수증 사진, 촬영 동영상</td><td>기기 내부(IndexedDB)·갤러리/사진 앱 앨범</td></tr>
+  </table>
+  <p class="muted">사진은 앱 안의 저장소(IndexedDB, 열리지 않는 기기에서는 localStorage 압축 사본)에 보관되고, 앱 설정의 '모든 데이터 초기화'로 지울 수 있습니다. 앱에서는 같은 사진이 기기 사진첩에도 저장됩니다 — 안드로이드는 갤러리의 <code>Pictures/집주인 월세노트/{호실}/</code>, iOS는 사진 앱의 '집주인 월세노트' 앨범입니다. 그 사본은 갤러리·사진 앱에서 직접 지웁니다. 사진은 어디로도 전송되지 않습니다.</p>
+  <p class="muted">입력한 신분증 번호 같은 민감한 정보도 기기 밖으로 나가지 않습니다. 다만 기기 자체를 다른 사람이 쓰거나 백업 설정이 켜져 있으면 그 범위 안에서 노출될 수 있으니, 기기 잠금을 설정해 두시길 권합니다.</p>
+
+  <h2>3. 정보를 쓰는 목적</h2>
+  <ul>
+    <li>이용자가 자기 세대의 임차인·수납·지출을 기록하고 조회하는 것</li>
+    <li>문자 템플릿에 호실·이름·금액 같은 값을 채워 넣는 것</li>
+    <li>엑셀·CSV 파일로 내보내는 것 (이용자가 직접 저장·공유할 때만)</li>
+  </ul>
+  <p>위 목적 외에 정보를 사용하지 않으며, 어떤 정보도 판매·제공·공유하지 않습니다.</p>
+
+  <h2>4. 외부로 나가는 경우</h2>
+  <ul>
+    <li><strong>문자 보내기</strong> — 이용자가 '문자 앱 열기'를 눌렀을 때만 기기의 기본 문자 앱이 열리고, 이용자가 직접 전송합니다. 앱이 자동으로 문자를 보내지 않습니다.</li>
+    <li><strong>전화 걸기</strong> — 이용자가 전화 버튼을 눌렀을 때 기기의 전화 앱이 열립니다.</li>
+    <li><strong>파일 내보내기</strong> — 이용자가 엑셀·CSV·주차카드·사진 ZIP 저장을 눌렀을 때 만든 파일을 기기에 저장합니다.</li>
+    <li><strong>사진 저장</strong> — 이용자가 사진을 추가했을 때 그 사진을 기기 저장소와 갤러리 앨범에 저장합니다(외부 전송 없음).</li>
+  </ul>
+  <p>이 과정도 개발자나 외부 서버로 정보를 보내지 않습니다.</p>
+
+  <h2>4-1. 구독 결제(프로) — Google Play · App Store</h2>
+  <ul>
+    <li>프로 구독은 <strong>Google Play(안드로이드)</strong> 또는 <strong>App Store(아이폰)</strong> 결제로만 이루어집니다. 카드·계좌 정보는 Google 또는 Apple이 처리하며, 이 앱은 결제 수단 정보를 받거나 저장하지 않습니다.</li>
+    <li>앱이 기기에 저장하는 것은 <strong>구독 여부·플랜 이름·다음 갱신일</strong>뿐이며, 앱을 열 때마다 Google Play 또는 App Store에 구독 상태를 다시 확인합니다.</li>
+    <li>안드로이드 구매·해지·환불 내역은 Google Play 계정의 '결제 및 정기 결제'에서, iOS는 기기 설정의 'Apple ID → 구독'에서 관리됩니다.</li>
+    <li>구독은 해지 전까지 자동 갱신됩니다. 해지해도 이미 결제한 기간이 끝날 때까지 프로 기능을 쓸 수 있습니다.</li>
+    <li>구독하지 않아도 무료 기능(호실 2개까지의 기록)은 그대로 쓸 수 있습니다.</li>
+  </ul>
+
+  <h2>5. 보관 기간과 삭제</h2>
+  <ul>
+    <li>기록은 이용자가 지울 때까지 기기에 남습니다.</li>
+    <li>앱 설정의 <strong>'모든 데이터 초기화'</strong>를 누르면 모든 기록·설정·템플릿이 즉시 삭제됩니다.</li>
+    <li>앱을 삭제(제거)하면 앱 저장 공간도 함께 지워집니다.</li>
+    <li>서버가 없으므로 개발자가 대신 삭제해 줄 데이터는 없습니다.</li>
+  </ul>
+
+  <h2>6. 백업과 기기 변경</h2>
+  <p>이 앱은 자체 백업 기능을 제공하지 않습니다. 기기를 바꾸거나 앱을 지우면 기록이 사라지므로, 필요한 기록은 설정의 <strong>엑셀(.xlsx) 내보내기</strong>로, 사진은 사진 탭의 <strong>사진·증빙 ZIP 받기</strong>로 파일을 남겨 두시길 권합니다(백업 JSON에는 사진이 포함되지 않습니다). 운영체제의 자동 백업 설정이 켜져 있다면 그 범위 안에서 백업본이 만들어질 수 있습니다.</p>
+
+  <h2>7. 아동의 개인정보</h2>
+  <p>이 앱은 만 18세 이상 임대인을 대상으로 하며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+  <h2>8. 방침의 변경</h2>
+  <p>내용이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다. 앱이 기기 밖으로 정보를 보내는 기능을 추가하게 되면, 그 전에 이 방침을 먼저 고치고 이용자에게 알립니다.</p>
+
+  <h2>9. 문의</h2>
+  <p>개인정보처리방침에 대해 궁금한 점이나 삭제 요청은 아래로 연락 주세요.</p>
+  <ul>
+    <li>운영자: 김한아</li>
+    <li>이메일: <strong>md.hkim@gmail.com</strong></li>
+  </ul>
+
+  <footer>
+    집주인 월세노트 (월세·보증금·임대관리) · 시행일 2026년 12월 8일<br>
+    이 앱은 Google Play와 Apple App Store를 통해 배포됩니다. 본 방침은 두 스토어의 개인정보·데이터 보안 정책을 따릅니다.
+  </footer>
+</div>
+</body>
+</html>
